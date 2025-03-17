@@ -18,6 +18,7 @@ The explanations in the image are excellent "one-liner" descriptions that captur
 
 Would you like me to connect these simplified explanations with specific real-world examples for any particular components? Or perhaps add more information about how these components interact with each other in common deployment scenarios?
 
+Clear Arch link: https://claude.site/artifacts/0d21253c-72d2-46e9-a917-9177540dcc7a?fullscreen=true
 ![image](https://github.com/user-attachments/assets/c6bfee1f-0e02-4c51-acbc-82c1d2664ef9)
 
 
